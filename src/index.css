@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.light {
+    @apply bg-lightPaper text-lightText; /* Default light theme styles */
+  }
+  
+  .dark  {
+    @apply bg-darkPaper text-darkText; /* Dark mode styles */
+  }
+
